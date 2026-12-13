@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order reconciliation · Sample report and pricing | Customidy</title>
+  <meta name="description" content="Compare store and CRM exports by order ID. See four errors hidden by matching totals, download the sample CSVs, or request a CAD 99 check from Customidy in Toronto.">
+  <link rel="canonical" href="https://customidy.com/order-check/">
+  <link rel="stylesheet" href="report.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" class="symbols">
+    <symbol id="up" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H5V2zM14 2v6h5M9 12h6m-6 4h4"/></symbol>
+  </svg>
+  <header class="wrap bar">
+    <a class="brand" href="../" aria-label="Customidy home">
+      <svg aria-hidden="true" viewBox="0 0 36 36" width="36" height="36">
+        <path fill="#304cdb" d="M33 9a17 17 0 1 0 0 18l-7-4.2a9 9 0 1 1 0-9.6z"/>
+        <path fill="#304cdb" d="m14 17 3.4 3.4L26 12l3 3-11.6 11.4L11 20z"/>
+      </svg>Customidy
+    </a>
+    <nav aria-label="Order reconciliation">
+      <a href="#findings">Sample report</a>
+      <a href="#pricing">Pricing</a>
+      <a class="nav-link" href="mailto:customidy.com@gmail.com?subject=Order%20check%20enquiry">Email us<svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="heading">
+      <div class="wrap spread">
+        <div class="intro">
+          <p class="eyebrow">Order reconciliation</p>
+          <h1 id="heading">The totals match.<br><em>Four orders don’t.</em></h1>
+          <p class="lead">A store exported 23 orders. Its CRM imported 23 rows. Checking the order IDs revealed a missing sale, a duplicate and two incorrect refund flags.</p>
+          <div class="actions">
+            <a class="button" href="#findings">See the four issues<svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+            <a class="text-link" href="#pricing">Get a check for CAD 99</a>
+          </div>
+        </div>
+        <div class="figure">
+          <div class="paper">
+            <div class="paper-head">
+              <h2><svg class="icon" aria-hidden="true"><use href="#file"/></svg>Export comparison</h2>
+              <span class="sample">Simulated data</span>
+            </div>
+            <table class="totals">
+              <caption class="sr-only">Raw totals before checking for duplicate orders</caption>
+              <thead><tr><th scope="col">Metric</th><th scope="col">Store</th><th scope="col">CRM</th><th scope="col"><span class="sr-only">Result</span></th></tr></thead>
+              <tbody>
+                <tr><th scope="row">Rows</th><td>23</td><td>23</td><td><svg class="icon" aria-hidden="true"><use href="#check"/></svg><span class="sr-only">Match</span></td></tr>
+                <tr><th scope="row">Gross · CAD</th><td>239.88</td><td>239.88</td><td><svg class="icon" aria-hidden="true"><use href="#check"/></svg><span class="sr-only">Match</span></td></tr>
+                <tr><th scope="row">Gross · USD</th><td>141.90</td><td>141.90</td><td><svg class="icon" aria-hidden="true"><use href="#check"/></svg><span class="sr-only">Match</span></td></tr>
+                <tr><th scope="row">Refunds · CAD</th><td>19.99</td><td>19.99</td><td><svg class="icon" aria-hidden="true"><use href="#check"/></svg><span class="sr-only">Match</span></td></tr>
+              </tbody>
+            </table>
+            <div class="distribution">
+              <div class="counts"><strong>19 matched IDs</strong><strong>4 flagged IDs</strong></div>
+              <div class="segments" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                <i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap report" aria-labelledby="findings">
+      <div class="report-head">
+        <h2 id="findings">What slipped through</h2>
+        <a href="findings.csv" class="download" download="customidy-findings.csv"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Download findings <span>CSV</span></a>
+      </div>
+      <p>We used the store as the reference and compared each order with the CRM export.</p>
+      <div class="frame">
+        <table class="issues" role="table">
+          <caption class="sr-only">Four differences and suggested changes to the CRM copy</caption>
+          <thead role="rowgroup"><tr role="row">
+            <th scope="col" role="columnheader">Order ID</th>
+            <th scope="col" role="columnheader">Issue</th>
+            <th scope="col" role="columnheader">Store</th>
+            <th scope="col" role="columnheader">CRM</th>
+            <th scope="col" role="columnheader">Suggested correction</th>
+          </tr></thead>
+          <tbody role="rowgroup">
+            <tr role="row">
+              <th scope="row" role="rowheader">SALE-01</th>
+              <td role="cell"><span class="flag">Refund mismatch</span></td>
+              <td role="cell"><span aria-hidden="true">Store</span>Refunded</td>
+              <td role="cell"><span aria-hidden="true">CRM</span>Paid</td>
+              <td role="cell">Mark CAD 19.99 as refunded.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">SALE-02</th>
+              <td role="cell"><span class="flag missing">Missing order</span></td>
+              <td role="cell"><span aria-hidden="true">Store</span>1 row</td>
+              <td role="cell"><span aria-hidden="true">CRM</span>0 rows</td>
+              <td role="cell">Restore the USD 12.90 sale.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">SALE-03</th>
+              <td role="cell"><span class="flag">Refund mismatch</span></td>
+              <td role="cell"><span aria-hidden="true">Store</span>Paid</td>
+              <td role="cell"><span aria-hidden="true">CRM</span>Refunded</td>
+              <td role="cell">Clear the incorrect refund flag.</td>
+            </tr>
+            <tr role="row">
+              <th scope="row" role="rowheader">SALE-04</th>
+              <td role="cell"><span class="flag duplicate">Duplicate order</span></td>
+              <td role="cell"><span aria-hidden="true">Store</span>1 row</td>
+              <td role="cell"><span aria-hidden="true">CRM</span>2 rows</td>
+              <td role="cell">Remove the extra USD 12.90 row.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="explanation">
+        <div>
+          <h3>Why the totals matched</h3>
+          <p>The extra USD 12.90 sale exactly offset the missing one. The CAD 19.99 refund moved to another order of the same value. After we corrected a copy and ran the check again, <strong>all 23 orders matched.</strong></p>
+        </div>
+        <div class="files">
+          <h3>Check the sample yourself</h3>
+          <p>Both files contain invented orders.</p>
+          <div>
+            <a href="store.csv" download="customidy-store.csv"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Store CSV</a>
+            <a href="crm.csv" download="customidy-crm.csv"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>CRM CSV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap offer" aria-labelledby="pricing">
+      <div class="offer-inner">
+        <div>
+          <p class="eyebrow">Fixed-price service</p>
+          <h2 id="pricing">Check your own exports</h2>
+          <p>We compare two anonymized CSV files of up to 500 rows each, using one shared ID and up to five fields. You get a list of differences, suggested fixes and a check you can run again.</p>
+          <p>To start, email just the column names and two made-up rows. Keep customer details, passwords and live account access private.</p>
+        </div>
+        <div class="price">
+          <strong><span>CAD</span> 99</strong>
+          <p>Preview before you pay. We aim to deliver within one business day after confirming scope and receiving usable files.</p>
+          <a class="button" href="mailto:customidy.com@gmail.com?subject=Order%20check%20%E2%80%94%20CAD%2099&amp;body=The%20two%20systems%20I%20use%20are%20...%0D%0AThe%20shared%20order%20ID%20is%20...%0D%0AThe%20fields%20I%20want%20to%20compare%20are%20...">Request a check<svg class="icon" aria-hidden="true"><use href="#up"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div><strong>Customidy Inc.</strong> · Toronto, Canada<br>We use AI-assisted tools.</div>
+    <a href="mailto:customidy.com@gmail.com">customidy.com@gmail.com</a>
+    <a href="../accessibility/">Accessibility and privacy</a>
+  </footer>
+</body>
+</html>
