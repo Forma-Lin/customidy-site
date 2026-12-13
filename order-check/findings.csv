@@ -1,0 +1,5 @@
+order_id,issue,currency,unit_gross,store,crm,suggested_action
+SALE-01,Refund mismatch,CAD,19.99,Refunded,Paid,Mark as refunded in CRM
+SALE-02,Missing order,USD,12.90,1 row,0 rows,Restore missing order from store
+SALE-03,Refund mismatch,CAD,19.99,Paid,Refunded,Clear incorrect CRM refund flag
+SALE-04,Duplicate order,USD,12.90,1 row,2 rows,Remove extra copy from CRM export
